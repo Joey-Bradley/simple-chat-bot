@@ -1,0 +1,10 @@
+# Ignore the virtual environment
+.venv/
+venv/
+
+# Ignore Python's temporary processing files
+__pycache__/
+
+# Ignore Mac and Windows system clutter
+.DS_Store
+Thumbs.db
